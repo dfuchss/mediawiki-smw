@@ -1,6 +1,6 @@
 # All versions are pinned here; the `# renovate:` comments let Renovate bump them (see renovate.json).
 # renovate: datasource=docker depName=mediawiki
-ARG MW_VERSION=1.46.3
+ARG MW_VERSION=1.46.4
 FROM mediawiki:${MW_VERSION}
 
 ARG MW_VERSION
