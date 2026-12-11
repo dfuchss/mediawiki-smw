@@ -15,7 +15,7 @@ ARG PAGEFORMS_SHA=88ad8f1805a11bb1c693ddd9e5311b059593344f
 # renovate: datasource=git-refs depName=HeaderTabs packageName=https://github.com/wikimedia/mediawiki-extensions-HeaderTabs branch=REL1_46
 ARG HEADERTABS_SHA=2ebfff718bbcbd03f722ba80a3ccd81085b8061a
 # renovate: datasource=git-refs depName=CodeMirror packageName=https://github.com/wikimedia/mediawiki-extensions-CodeMirror branch=REL1_46
-ARG CODEMIRROR_SHA=9831c3b62d98c83265aaa108cabfb81450d8f2a8
+ARG CODEMIRROR_SHA=0eb20443aac9c19207f32288b514932f2f9081a3
 # Roboto webfont (self-hosted, see the font step below); bump version and checksum together
 ARG ROBOTO_VERSION=5.3.0
 ARG ROBOTO_SHA256=77620f437249772e381698224ea1bddd01c985ecd60267a63ddc96b9eb9348f7
