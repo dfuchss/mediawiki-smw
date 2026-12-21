@@ -10,8 +10,8 @@ ARG SMW_VERSION=7.4.1
 ARG SRF_VERSION=6.0.1
 # Git extensions, pinned by commit. PageForms follows its release tags: REL1_46 (6.0.5) still calls
 # an SMW API that SMW 7 removed ("Fix support for SMW 7" is in 6.0.11). The others follow REL1_46.
-# renovate: datasource=git-tags depName=PageForms packageName=https://github.com/wikimedia/mediawiki-extensions-PageForms version=6.0.11
-ARG PAGEFORMS_SHA=88ad8f1805a11bb1c693ddd9e5311b059593344f
+# renovate: datasource=git-tags depName=PageForms packageName=https://github.com/wikimedia/mediawiki-extensions-PageForms version=6.2.1
+ARG PAGEFORMS_SHA=3382a282e725c71b7011dbb7803dc926908a1559
 # renovate: datasource=git-refs depName=HeaderTabs packageName=https://github.com/wikimedia/mediawiki-extensions-HeaderTabs branch=REL1_46
 ARG HEADERTABS_SHA=4aaaa857dc382b8585c1b0ed6b2a012e53523f5f
 # renovate: datasource=git-refs depName=CodeMirror packageName=https://github.com/wikimedia/mediawiki-extensions-CodeMirror branch=REL1_46
