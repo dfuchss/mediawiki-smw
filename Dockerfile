@@ -13,7 +13,7 @@ ARG SRF_VERSION=6.0.1
 # renovate: datasource=git-tags depName=PageForms packageName=https://github.com/wikimedia/mediawiki-extensions-PageForms version=6.0.11
 ARG PAGEFORMS_SHA=88ad8f1805a11bb1c693ddd9e5311b059593344f
 # renovate: datasource=git-refs depName=HeaderTabs packageName=https://github.com/wikimedia/mediawiki-extensions-HeaderTabs branch=REL1_46
-ARG HEADERTABS_SHA=c43171865de0d985f444c70d7b3deb32d6502583
+ARG HEADERTABS_SHA=41ef4debe82671f4d8b3b3e228202f229fa187e9
 # renovate: datasource=git-refs depName=CodeMirror packageName=https://github.com/wikimedia/mediawiki-extensions-CodeMirror branch=REL1_46
 ARG CODEMIRROR_SHA=812c61d1ae9a98bc08244976b4987a9ecd42663f
 # Roboto webfont (self-hosted, see the font step below); bump version and checksum together
