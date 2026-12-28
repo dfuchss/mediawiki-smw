@@ -1,11 +1,11 @@
 # All versions are pinned here; the `# renovate:` comments let Renovate bump them (see renovate.json).
 # renovate: datasource=docker depName=mediawiki
-ARG MW_VERSION=1.46.4
+ARG MW_VERSION=1.46.5
 FROM mediawiki:${MW_VERSION}
 
 ARG MW_VERSION
 # renovate: datasource=packagist depName=mediawiki/semantic-media-wiki
-ARG SMW_VERSION=7.4.1
+ARG SMW_VERSION=7.5.2
 # renovate: datasource=packagist depName=mediawiki/semantic-result-formats
 ARG SRF_VERSION=6.0.2
 # Git extensions, pinned by commit. PageForms follows its release tags: REL1_46 (6.0.5) still calls
@@ -13,9 +13,9 @@ ARG SRF_VERSION=6.0.2
 # renovate: datasource=git-tags depName=PageForms packageName=https://github.com/wikimedia/mediawiki-extensions-PageForms version=6.0.11
 ARG PAGEFORMS_SHA=88ad8f1805a11bb1c693ddd9e5311b059593344f
 # renovate: datasource=git-refs depName=HeaderTabs packageName=https://github.com/wikimedia/mediawiki-extensions-HeaderTabs branch=REL1_46
-ARG HEADERTABS_SHA=2ebfff718bbcbd03f722ba80a3ccd81085b8061a
+ARG HEADERTABS_SHA=41ef4debe82671f4d8b3b3e228202f229fa187e9
 # renovate: datasource=git-refs depName=CodeMirror packageName=https://github.com/wikimedia/mediawiki-extensions-CodeMirror branch=REL1_46
-ARG CODEMIRROR_SHA=9831c3b62d98c83265aaa108cabfb81450d8f2a8
+ARG CODEMIRROR_SHA=812c61d1ae9a98bc08244976b4987a9ecd42663f
 # Roboto webfont (self-hosted, see the font step below); bump version and checksum together
 ARG ROBOTO_VERSION=5.3.0
 ARG ROBOTO_SHA256=77620f437249772e381698224ea1bddd01c985ecd60267a63ddc96b9eb9348f7
